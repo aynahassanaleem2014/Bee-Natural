@@ -1,0 +1,221 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ---------- Body ---------- */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: radial-gradient(#f5ecab, #fff);
+  color: #555;
+  line-height: 1.5;
+}
+
+/* ---------- Wrapper ---------- */
+.style {
+  max-width: 1300px;
+  margin: auto;
+  padding: 0 25px;
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+}
+
+.logo img {
+  width: 125px;
+}
+
+/* ---------- Navigation Links ---------- */
+nav ul {
+  list-style: none;
+}
+
+nav ul li {
+  display: inline-block;
+  margin-right: 20px;
+}
+
+nav ul li:last-child {
+  margin-right: 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: #555;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #c99b2e; /* soft honey color */
+}
+
+/* ---------- Main Row ---------- */
+.row {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 50px;
+  gap: 20px;
+}
+
+/* ---------- Product Images ---------- */
+.pic {
+  flex-basis: 30%;
+  min-width: 250px;
+  text-align: center;
+}
+
+.pic img {
+  width: 100%;
+  max-width: 300px;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+  background: none;
+}
+
+.pic img:hover {
+  transform: scale(1.05);
+}
+
+/* ---------- Text Elements ---------- */
+.main h2 {
+  text-align: center;
+  color: #3d3a1a; /* dark honey text */
+  margin-bottom: 10px;
+}
+
+.main p {
+  text-align: center;
+  color: #6a6332;
+  font-size: 1.1rem;
+}
+
+/* ---------- Responsive Design ---------- */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+  }
+
+  nav ul {
+    text-align: center;
+    margin-top: 10px;
+  }
+
+  nav ul li {
+    display: block;
+    margin: 10px 0;
+  }
+
+  .row {
+    flex-direction: column;
+    margin-top: 30px;
+  }
+
+  .pic {
+    flex-basis: 100%;
+  }
+}
+
+.about p{
+	font-family: sans-serif;
+	text-align: center;
+	color: black;
+}
+
+.about h1{
+  text-align: center;
+}
+
+.hero img{
+	text-align: center;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 per row */
+  gap: 20px; /* space between items */
+  justify-items: center; /* center products in each cell */
+  padding: 20px;
+}
+
+/* Product Cards */
+.product {
+  text-align: center;
+  background-color: #fff; /* optional for card style */
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 250px; /* keep product boxes from stretching too much */
+}
+
+.products img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.products h2{
+  text-align: center;
+}
+
+.Ptag{
+  text-align: center;
+}
+
+/* Products Title */
+.products-title {
+  text-align: center;
+  font-size: 2rem;
+  color: #3d3a1a;
+  margin: 30px 0;
+}
+
+/* Product Grid */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  justify-items: center;
+  padding: 20px;
+}
+
+/* Product Cards */
+.product {
+  text-align: center;
+  background-color: #fff;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 250px;
+}
+
+.product img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.product img:hover {
+  transform: scale(1.05);
+}
+
+.product h4 {
+  margin: 10px 0 5px;
+  color: #3d3a1a;
+}
+
+.product p {
+  color: #6a6332;
+  font-weight: bold;
+}
